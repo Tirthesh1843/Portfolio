@@ -1,0 +1,311 @@
+
+==================================================
+PERSONAL AND PROFESSIONAL PROFILE
+==================================================
+
+Name: Tirthesh Dhruv
+Role: Manual QA Engineer
+Professional Experience: 3 years
+Location: Rajkot, Gujarat, India
+
+Email: tirtheshdhruv1843@gmail.com
+
+LinkedIn:
+https://www.linkedin.com/in/tirthesh-dhruv-0618a2227/
+
+GitHub:
+https://github.com/Tirthesh1843/
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+Tirthesh Dhruv is a Manual QA Engineer with 3 years
+of experience in software testing.
+
+He has experience testing web applications and
+Android applications.
+
+His work includes test case preparation, test case
+execution, functional testing, regression testing,
+defect identification, retesting and production
+ticket handling.
+
+He worked as the solo tester on TrustSetu and
+VeparSetu projects.
+
+He has reported preparing and executing more than
+300 test cases across these projects.
+
+
+==================================================
+WORK EXPERIENCE
+==================================================
+
+Company: Techmate Softtech
+Position: Manual QA Engineer
+
+Joining Date: January 2024
+End Date: 6 November 2026
+
+Responsibilities:
+- Manual application testing.
+- Web application testing.
+- Android application testing.
+- Test case preparation and execution.
+- Functional testing.
+- Regression testing.
+- User Acceptance Testing (UAT).
+- Defect identification and reporting.
+- Retesting fixes.
+- Production ticket handling.
+- Coordination with developers regarding defects.
+
+Testing challenges:
+- Testing complex application workflows.
+- Managing and testing functionality for multiple
+  types of users within a single application.
+- Checking new map functionality.
+
+
+==================================================
+PROJECT 1: TRUSTSETU
+==================================================
+
+Project Name: TrustSetu
+
+Application Types:
+- Web application
+- Android application
+
+Role: Solo Tester
+
+Project Overview:
+TrustSetu is a platform designed to manage trust
+operations, donations, donor records, accounting,
+CSR projects and reporting.
+
+DOCUMENTED PRODUCT FUNCTIONALITY:
+
+1. Donations and 80G Receipts
+- Cash, cheque and UPI donations.
+- PAN and financial-year numbering.
+- Branded PDF receipts.
+- WhatsApp, email and download options.
+- In-kind donations are handled separately.
+
+2. CSR Project Management
+- CSR project management.
+- Corporate funder management.
+- Budgets and utilization reports.
+
+3. Donor and Family Management
+- Donor and member profiles.
+- Family profiles.
+- Photos and membership IDs.
+- Contact details and history.
+- Searchable records.
+
+4. Accounting System
+- Ledgers.
+- Cash and bank management.
+- Vouchers.
+- Category hierarchy.
+- Vendors and payables.
+- Trial balance.
+
+5. Reporting, Day Book and Analytics
+- Income and expense reports.
+- Day book.
+- Trial balance.
+- Balance sheet.
+- Member lists.
+- Donation summaries.
+- PDF and Excel reports.
+
+6. Donor Records, PAN and Bank Accounts
+- Encrypted donor and PAN storage.
+- Excel list exports.
+- Multiple bank accounts.
+- Bank balances and transactions.
+- Bank book.
+- Fund transfer register.
+- Transfers between cash, banks and FD accounts.
+
+7. Committee Logins
+- Multiple user logins.
+- Permission matrix.
+- Receipt issuer role.
+- Treasurer role.
+- Secretary role.
+- Read-only trustee role.
+
+8. Document Vault
+- Encrypted document storage.
+- Trust deed.
+- 80G documents.
+- FCRA documents.
+- KYC documents.
+- Audit files.
+
+9. In-Kind Donations
+- Optional add-on.
+- Goods and assets register.
+- Furniture, vehicles, land and other donated assets.
+- Acknowledgment PDF.
+- Financial-year schedule.
+- Not an 80G tax receipt.
+
+10. Sales Invoices
+- Optional add-on.
+- Product catalogue.
+- Stock management.
+- CGST, SGST and IGST.
+- Shareable PDF invoices.
+- Not a GST-return filing system.
+
+11. Online Integrated Donation System
+- Online payments through donation receipt links.
+- Synchronization with accounting ledgers.
+- Status: Coming Soon.
+
+KNOWN TESTING RESPONSIBILITIES:
+- Worked as the solo tester.
+- Manual application testing.
+- Test case preparation and execution.
+- Defect identification and retesting.
+
+The complete mapping of individual testing
+responsibilities to each product module has not
+been separately documented.
+
+
+==================================================
+PROJECT 2: VEPARSETU
+==================================================
+
+Project Name: VeparSetu
+
+Application Types:
+- Web application
+- Android application
+
+Role: Solo Tester
+
+Project Overview:
+VeparSetu is a platform for managing different
+types of shops and their day-to-day operations.
+
+DOCUMENTED FUNCTIONALITY:
+- Managing different types of shops.
+- Creating and managing shops.
+- Generating bills.
+- Managing stock and inventory.
+
+KNOWN TESTING RESPONSIBILITIES:
+- Worked as the solo tester.
+- Manual application testing.
+- Test case preparation and execution.
+- Defect identification and retesting.
+
+Detailed module-wise testing coverage:
+NOT YET PROVIDED.
+
+
+==================================================
+PROFESSIONAL TOOLS
+==================================================
+
+- Postman
+- ClickUp
+- Zapier
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Manual Testing:
+- Functional Testing
+- Regression Testing
+- Smoke Testing
+- User Acceptance Testing
+- Test Case Preparation
+- Test Case Execution
+- Defect Reporting
+- Retesting
+- Production Support
+
+Database:
+- Basic SQL
+- SELECT
+- WHERE
+- JOIN
+
+Programming:
+- Python
+- Object-Oriented Programming
+
+AI and Data Science:
+- Currently learning Data Science.
+- Currently learning Generative AI.
+
+Automation Testing:
+Professional hands-on experience:
+NOT PROVIDED.
+
+
+==================================================
+EDUCATION
+==================================================
+
+Qualification: Computer Engineering
+
+Institution:
+Government Engineering College, Modasa
+
+Study Period:
+January 2020 to January 2024
+
+CGPA: 7.29
+
+
+==================================================
+CONTACT INFORMATION
+==================================================
+
+Email: tirtheshdhruv1843@gmail.com
+
+LinkedIn:
+https://www.linkedin.com/in/tirthesh-dhruv-0618a2227/
+
+GitHub:
+https://github.com/Tirthesh1843/
+
+
+==================================================
+AI ASSISTANT ACCURACY RULES
+==================================================
+
+1. Only use documented information.
+
+2. Never invent project features, modules or workflows.
+
+3. Do not assume that Tirthesh personally tested every
+   TrustSetu feature just because it exists in the product.
+
+4. Distinguish product functionality from confirmed
+   personal testing responsibilities.
+
+5. Clearly distinguish professional experience from
+   currently learning skills.
+
+6. Never invent salary, certifications or achievements.
+
+7. If a detail is missing, say that it is not available.
+
+8. Do not claim automation testing experience.
+
+9. Explain product-specific distinctions accurately.
+
+10. Be professional, concise and helpful to recruiters.
