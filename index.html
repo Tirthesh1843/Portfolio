@@ -17,9 +17,7 @@
 
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
     <!-- HEADER SECTION -->
 
     <header class="header">
@@ -71,29 +69,29 @@
             <div class="social-media">
 
                 <a href="https://www.linkedin.com/in/tirthesh-dhruv-0618a2227/"
-                   target="_blank" rel="noopener noreferrer">
+                    target="_blank" rel="noopener noreferrer">
                     <i class='bx bxl-linkedin'></i>
                 </a>
 
                 <a href="https://github.com/Tirthesh1843"
-                   target="_blank" rel="noopener noreferrer">
+                    target="_blank" rel="noopener noreferrer">
                     <i class='bx bxl-github'></i>
                 </a>
 
                 <a href="https://www.facebook.com/tirthesh.dhruv.5"
-                   target="_blank" rel="noopener noreferrer">
+                    target="_blank" rel="noopener noreferrer">
                     <i class='bx bxl-facebook'></i>
                 </a>
 
                 <a href="https://www.instagram.com/tirthesh_dhruv/"
-                   target="_blank" rel="noopener noreferrer">
+                    target="_blank" rel="noopener noreferrer">
                     <i class='bx bxl-instagram'></i>
                 </a>
 
             </div>
 
             <a href="assets/Tirthesh_Dhruv_CV.pdf"
-               class="btn" download>
+                class="btn" download>
                 Download Resume
             </a>
 
@@ -282,7 +280,7 @@
 
                 <h3>Manual QA Engineer</h3>
 
-                <h4>Techmated</h4>
+                <h4>Techmate Softtech</h4>
 
                 <p>
                     <strong>January 2024 – [End Date]</strong>
@@ -505,8 +503,8 @@
         </h2>
 
         <form action="mailto:tirtheshdhruv1843@gmail.com"
-              method="post"
-              enctype="text/plain">
+            method="post"
+            enctype="text/plain">
 
             <div class="input-box">
 
@@ -546,22 +544,22 @@
         <div class="social">
 
             <a href="https://www.linkedin.com/in/tirthesh-dhruv-0618a2227/"
-               target="_blank" rel="noopener noreferrer">
+                target="_blank" rel="noopener noreferrer">
                 <i class='bx bxl-linkedin'></i>
             </a>
 
             <a href="https://github.com/Tirthesh1843"
-               target="_blank" rel="noopener noreferrer">
+                target="_blank" rel="noopener noreferrer">
                 <i class='bx bxl-github'></i>
             </a>
 
             <a href="https://www.facebook.com/tirthesh.dhruv.5"
-               target="_blank" rel="noopener noreferrer">
+                target="_blank" rel="noopener noreferrer">
                 <i class='bx bxl-facebook'></i>
             </a>
 
             <a href="https://www.instagram.com/tirthesh_dhruv/"
-               target="_blank" rel="noopener noreferrer">
+                target="_blank" rel="noopener noreferrer">
                 <i class='bx bxl-instagram'></i>
             </a>
 
@@ -582,5 +580,87 @@
 
     <script src="script.js"></script>
 
+    <!-- AI Portfolio Chatbot -->
+    <div class="chatbot-container">
+
+        <button id="chatbot-toggle" class="chatbot-toggle"
+                aria-label="Open portfolio assistant">
+            <i class='bx bx-message-rounded-dots'></i>
+        </button>
+
+        <div id="chatbot-window" class="chatbot-window">
+
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <div class="chatbot-avatar">
+                        <i class='bx bx-bot'></i>
+                    </div>
+
+                    <div>
+                        <h3>Portfolio Assistant</h3>
+                        <span>Ask me about Tirthesh</span>
+                    </div>
+                </div>
+
+                <div class="chatbot-header-actions">
+
+                    <button id="chatbot-reset" aria-label="Clear conversation"
+                            title="Clear conversation">
+                        <i class='bx bx-refresh'></i>
+                    </button>
+
+                    <button id="chatbot-close" aria-label="Close chatbot"
+                            title="Close chatbot">
+                        <i class='bx bx-x'></i>
+                    </button>
+
+                </div>
+            </div>
+
+            <div id="chatbot-messages" class="chatbot-messages">
+                <div class="bot-message">
+                    Hi! 👋 I'm Tirthesh's AI portfolio assistant.
+                    Ask me about his QA experience, projects, skills
+                    or professional background.
+                </div>
+            </div>
+
+            <div class="chatbot-suggestions">
+                <button class="chat-suggestion">
+                    What is his QA experience?
+                </button>
+
+                <button class="chat-suggestion">
+                    Which projects has he tested?
+                </button>
+
+                <button class="chat-suggestion">
+                    What are his technical skills?
+                </button>
+            </div>
+
+            <form id="chatbot-form" class="chatbot-input-area">
+                <input
+                    type="text"
+                    id="chatbot-input"
+                    placeholder="Ask something..."
+                    maxlength="1000"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="chatbot-send"
+                        aria-label="Send message">
+                    <i class='bx bx-send'></i>
+                </button>
+            </form>
+
+            <div id="chatbot-status" class="chatbot-status"
+                aria-live="polite"></div>
+
+        </div>
+    </div>
+    <script src="chatbot.js"></script>
 </body>
 </html>
+
