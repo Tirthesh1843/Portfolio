@@ -9,7 +9,7 @@ const chatbotMessages = document.getElementById("chatbot-messages");
 const chatbotSend = document.getElementById("chatbot-send");
 const chatbotStatus = document.getElementById("chatbot-status");
 
-const API_URL = "https://tirthesh1843-portfolio-chatbot.onrender.com/api/chat";
+const API_URL = "https://tirthesh1843-portfolio-chatbot.portfolio-chatbot.workers.dev/api/chat";
 
 let conversationHistory = [];
 
