@@ -8,7 +8,7 @@ from flask_cors import CORS
 
 app = Flask(__name__)
 
-# Allow requests only from your live portfolio.
+# The public frontend is hosted as the Portfolio GitHub Pages project site.
 CORS(
     app,
     resources={
@@ -79,6 +79,11 @@ def home():
         "status": "online",
         "service": "Tirthesh Portfolio Chatbot API"
     })
+
+
+@app.route("/healthz", methods=["GET"])
+def health():
+    return jsonify({"status": "ok"})
 
 
 @app.route("/api/chat", methods=["POST"])
@@ -180,3 +185,4 @@ if __name__ == "__main__":
         port=int(os.getenv("PORT", 5000)),
         debug=False
     )
+

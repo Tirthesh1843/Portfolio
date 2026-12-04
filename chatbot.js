@@ -9,7 +9,7 @@ const chatbotMessages = document.getElementById("chatbot-messages");
 const chatbotSend = document.getElementById("chatbot-send");
 const chatbotStatus = document.getElementById("chatbot-status");
 
-const API_URL = "http://127.0.0.1:5000/api/chat";
+const API_URL = "https://tirthesh1843-portfolio-chatbot.onrender.com/api/chat";
 
 let conversationHistory = [];
 
@@ -173,3 +173,4 @@ document.querySelectorAll(".chat-suggestion").forEach(button => {
     });
 
 });
+
